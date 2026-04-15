@@ -1,0 +1,22 @@
+# 敏感配置
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Playwright
+screenshots/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# 迭代状态文件（由目标项目管理）
+harness-state.json
+harness-config.yaml
